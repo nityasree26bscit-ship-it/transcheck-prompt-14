@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transcheck — Country Selection</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Transcheck</span>
+            <span class="brand-tag">Country Selection</span>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <button class="btn btn-primary btn-sm" type="button" id="printBtn">Print Country Guide</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Hero with Quick Selector -->
+      <section class="hero" aria-labelledby="heroHeading">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Destination Guide
+          </div>
+          <h1 id="heroHeading">Choose Your Destination Country</h1>
+          <p class="hero-sub">
+            Select where you plan to submit your documents to view country-specific translation rules, accepted languages, certification standards, and submission tips.
+          </p>
+        </div>
+
+        <div class="hero-selector">
+          <label for="countryDropdown">Quick Jump to Country</label>
+          <select id="countryDropdown" aria-label="Choose destination country"></select>
+          <label for="countrySearch">Search Countries</label>
+          <input type="search" id="countrySearch" placeholder="Type a country or authority..." />
+        </div>
+      </section>
+
+      <!-- Region Filter Tabs -->
+      <section class="nav-row" aria-label="Filter countries by region">
+        <div class="region-tabs" role="tablist" id="regionTabs"></div>
+        <span class="result-count" id="resultCount">9 countries</span>
+      </section>
+
+      <!-- Country Cards Grid -->
+      <section class="country-grid" id="countryGrid" aria-label="Available destination countries"></section>
+
+      <!-- Country-Specific Details Panel -->
+      <section class="detail-panel" id="detailPanel" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
